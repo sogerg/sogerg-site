@@ -117,6 +117,17 @@ const APPS = [
     }
   },
   {
+    name: "Bassin Registre",
+    tagline: "Carnet sanitaire piscine & ECS",
+    description:
+      "Le carnet sanitaire des piscines de campings, hôtels, gîtes et résidences : relevés chlore et pH horodatés matin et soir, seuils affichés avec leur source, registre légionelles et PDF prêt pour le contrôle, même sans réseau au local technique.",
+    icon: "assets/icons/bassinregistre.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6840074870",
+      android: null
+    }
+  },
+  {
     name: "Next Volume",
     tagline: "Le tome suivant de vos séries",
     description:
