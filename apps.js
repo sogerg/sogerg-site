@@ -128,6 +128,17 @@ const APPS = [
     }
   },
   {
+    name: "Regatta Scorer",
+    tagline: "Chrono, ratings et classement",
+    description:
+      "Lancez le départ, pointez chaque bateau sur la ligne et publiez le classement de la série depuis le bateau comité. Temps compensés, points selon les Règles de course à la voile, sans réseau ni compte.",
+    icon: "assets/icons/regattascorer.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6842168179",
+      android: null
+    }
+  },
+  {
     name: "Next Volume",
     tagline: "Le tome suivant de vos séries",
     description:
