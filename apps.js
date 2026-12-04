@@ -128,6 +128,17 @@ const APPS = [
     }
   },
   {
+    name: "Knotwise",
+    tagline: "Planificateur de macramé",
+    description:
+      "Empilez les bandes de votre pièce, nœud par nœud, et Knotwise calcule la longueur de corde à couper pour chaque brin, tête d'alouette comprise. Notes, photos et unités métriques ou impériales, sans compte ni réseau.",
+    icon: "assets/icons/knotwise.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6842607147",
+      android: null
+    }
+  },
+  {
     name: "Regatta Scorer",
     tagline: "Chrono, ratings et classement",
     description:
