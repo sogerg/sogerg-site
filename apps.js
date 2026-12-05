@@ -128,6 +128,17 @@ const APPS = [
     }
   },
   {
+    name: "Clubtally",
+    tagline: "Valeur occasion des clubs de golf",
+    description:
+      "Photographiez la tête et l'étiquette du shaft : Clubtally identifie le club, note son état zone par zone et estime ce qu'il vaut entre particuliers et en reprise magasin. Inventaire du sac, écarts de loft et fiche PDF à joindre à une annonce.",
+    icon: "assets/icons/clubtally.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6842865923",
+      android: null
+    }
+  },
+  {
     name: "Knotwise",
     tagline: "Planificateur de macramé",
     description:
