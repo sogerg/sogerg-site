@@ -128,6 +128,17 @@ const APPS = [
     }
   },
   {
+    name: "Jinwire",
+    tagline: "Carnet de bonsaï",
+    description:
+      "Vos bonsaïs, leurs ligatures et leurs travaux au bon moment : un rappel pour contrôler le fil avant qu'il ne marque l'écorce, la branche repérée sur la photo, un calendrier par espèce qui cite ses sources et deux photos datées côte à côte.",
+    icon: "assets/icons/jinwire.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6843786689",
+      android: null
+    }
+  },
+  {
     name: "Clubtally",
     tagline: "Valeur occasion des clubs de golf",
     description:
