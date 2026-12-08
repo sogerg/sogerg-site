@@ -128,6 +128,17 @@ const APPS = [
     }
   },
   {
+    name: "Sprayfolio",
+    tagline: "Registre phytosanitaire",
+    description:
+      "Chaque traitement noté au bord du champ en quatre étapes : produit, parcelles, dose, date. Le délai avant récolte s'affiche, les corrections restent tracées et le registre s'exporte en CSV, JSON ou PDF. Sans compte, données sur votre téléphone.",
+    icon: "assets/icons/sprayfolio.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6844235634",
+      android: null
+    }
+  },
+  {
     name: "Jinwire",
     tagline: "Carnet de bonsaï",
     description:
