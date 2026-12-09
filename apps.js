@@ -150,6 +150,17 @@ const APPS = [
     }
   },
   {
+    name: "Sunparity",
+    tagline: "Production solaire réelle vs prévue",
+    description:
+      "Vos panneaux produisent-ils ce qu'ils devraient ? Décrivez l'installation une fois, saisissez ou photographiez vos relevés : l'app compare la production réelle à celle attendue avec l'ensoleillement réel de la période. Toiture ou centrale de balcon, toutes marques, sans compte.",
+    icon: "assets/icons/sunparity.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6844725676",
+      android: null
+    }
+  },
+  {
     name: "Jinwire",
     tagline: "Carnet de bonsaï",
     description:
