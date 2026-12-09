@@ -139,6 +139,17 @@ const APPS = [
     }
   },
   {
+    name: "Pirso",
+    tagline: "Carnet de tir du chasseur",
+    description:
+      "Le carnet de tir du chasseur : tests de tir par pays, séances chronométrées, munitions avec ou sans plomb, trajectoire calculée depuis le tableau de la boîte, et le carnet de chaque arme en PDF. Tout reste sur votre téléphone.",
+    icon: "assets/icons/pirso.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6821452456",
+      android: null
+    }
+  },
+  {
     name: "Jinwire",
     tagline: "Carnet de bonsaï",
     description:
