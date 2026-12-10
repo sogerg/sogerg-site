@@ -161,6 +161,17 @@ const APPS = [
     }
   },
   {
+    name: "Bergerie",
+    tagline: "Registre d'élevage chèvres et moutons",
+    description:
+      "Le registre d'élevage des petits détenteurs de chèvres et de moutons : boucles à poser, mouvements à notifier, recensement, traitements et temps d'attente, avec le registre en PDF à imprimer. Tout reste sur votre téléphone.",
+    icon: "assets/icons/bergerie.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6845052726",
+      android: null
+    }
+  },
+  {
     name: "Jinwire",
     tagline: "Carnet de bonsaï",
     description:
