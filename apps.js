@@ -161,6 +161,17 @@ const APPS = [
     }
   },
   {
+    name: "Inklot",
+    tagline: "Consentement tatouage et registre des encres",
+    description:
+      "La fiche de consentement du salon de tatouage, signée par le client sur la tablette dans sa langue, avec le questionnaire de santé, chaque lot d'encre noté et un registre qui retrouve qui a reçu quel lot. Tatouage, maquillage permanent et piercing.",
+    icon: "assets/icons/inklot.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6845413423",
+      android: null
+    }
+  },
+  {
     name: "Bergerie",
     tagline: "Registre d'élevage chèvres et moutons",
     description:
