@@ -161,6 +161,17 @@ const APPS = [
     }
   },
   {
+    name: "Boulodrome",
+    tagline: "Concours de pétanque : tirage et poules",
+    description:
+      "Organisez votre concours de pétanque sur un téléphone ou une tablette : inscriptions, tirage vérifiable, poules, système suisse, concours en parties, terrains, scores et feuille de résultats en PDF. Sans compte et hors ligne.",
+    icon: "assets/icons/boulodrome.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6845786849",
+      android: null
+    }
+  },
+  {
     name: "Inklot",
     tagline: "Consentement tatouage et registre des encres",
     description:
