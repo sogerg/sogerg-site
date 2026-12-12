@@ -7,6 +7,17 @@
 
 const APPS = [
   {
+    name: "Camper Weight",
+    tagline: "Poids camping-car et caravane",
+    description:
+      "Charge utile, PTAC et charge de chaque essieu en direct, objet par objet, avant de partir. Pesées, attelage et règles par pays. Tout reste sur votre téléphone.",
+    icon: "assets/icons/camperweight.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6845977424",
+      android: null
+    }
+  },
+  {
     name: "Calcul Béton",
     tagline: "Dosage, dalle et volumes de coulage",
     description:
