@@ -7,6 +7,17 @@
 
 const APPS = [
   {
+    name: "Antique Clock Identifier",
+    tagline: "Horloges et pendules anciennes",
+    description:
+      "Photographiez le cadran, la caisse et la platine du mouvement : type, fabricant, période probable, indices d'originalité et valeur indicative. Avec aide au réglage du tic-tac et carnet d'entretien.",
+    icon: "assets/icons/antiqueclock.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6846485850",
+      android: null
+    }
+  },
+  {
     name: "Camper Weight",
     tagline: "Poids camping-car et caravane",
     description:
