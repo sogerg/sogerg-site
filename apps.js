@@ -7,6 +7,17 @@
 
 const APPS = [
   {
+    name: "Garland Studio",
+    tagline: "Arches et guirlandes de ballons",
+    description:
+      "Dessinez au doigt l'arche ou la guirlande, envoyez la maquette au client avec votre logo, puis sortez le comptage des ballons par taille et couleur, la liste de prélèvement et le devis.",
+    icon: "assets/icons/garlandstudio.png",
+    links: {
+      ios: "https://apps.apple.com/app/id6847140804",
+      android: null
+    }
+  },
+  {
     name: "Antique Clock Identifier",
     tagline: "Horloges et pendules anciennes",
     description:
